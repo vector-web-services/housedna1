@@ -125,6 +125,83 @@ function Router() {
           </div>
         );
       
+      case 'how-it-works':
+        return (
+          <div className="container mx-auto px-6 py-8">
+            <div className="mb-8">
+              <h1 className="text-3xl font-bold mb-2">How it Works</h1>
+              <p className="text-muted-foreground">
+                Discover how House DNA uses AI to provide comprehensive property intelligence.
+              </p>
+            </div>
+            
+            <div className="max-w-4xl mx-auto space-y-8">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div className="text-center p-6 border rounded-lg">
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <span className="text-primary font-bold">1</span>
+                  </div>
+                  <h3 className="font-semibold mb-2">Scan or Search</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Use QR codes on-site or search our property database to find detailed information.
+                  </p>
+                </div>
+                
+                <div className="text-center p-6 border rounded-lg">
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <span className="text-primary font-bold">2</span>
+                  </div>
+                  <h3 className="font-semibold mb-2">AI Analysis</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Our AI analyzes property documents, images, surveys, and historical data for insights.
+                  </p>
+                </div>
+                
+                <div className="text-center p-6 border rounded-lg">
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <span className="text-primary font-bold">3</span>
+                  </div>
+                  <h3 className="font-semibold mb-2">Get Insights</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Receive comprehensive risk assessments, recommendations, and expert advice.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="prose prose-lg max-w-none">
+                <h2 className="text-2xl font-bold mb-4">The House DNA Advantage</h2>
+                <p className="text-muted-foreground mb-6">
+                  House DNA revolutionizes property intelligence by combining comprehensive data collection with advanced AI analysis, providing unparalleled insights for property professionals and buyers.
+                </p>
+                
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  <div>
+                    <h3 className="text-xl font-semibold mb-3">Data Collection</h3>
+                    <ul className="space-y-2 text-muted-foreground">
+                      <li>• Comprehensive property surveys</li>
+                      <li>• Historical documents and records</li>
+                      <li>• High-resolution images and videos</li>
+                      <li>• Floor plans and architectural drawings</li>
+                      <li>• Legal documents and certificates</li>
+                    </ul>
+                  </div>
+                  
+                  <div>
+                    <h3 className="text-xl font-semibold mb-3">AI Processing</h3>
+                    <ul className="space-y-2 text-muted-foreground">
+                      <li>• Structural issue detection in images</li>
+                      <li>• Document text extraction and analysis</li>
+                      <li>• Risk assessment algorithms</li>
+                      <li>• Market trend analysis</li>
+                      <li>• Predictive maintenance insights</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      
       default:
         return <NotFound />;
     }

@@ -40,6 +40,7 @@ export default function Header({ onNavigate }: HeaderProps) {
   const { theme, setTheme } = useTheme();
 
   const navigation = [
+    { name: 'How it Works', href: 'how-it-works', icon: Settings },
     { name: 'Search', href: 'search', icon: Search },
     { name: 'Properties', href: 'properties', icon: Home },
     { name: 'Documents', href: 'documents', icon: FileText },
